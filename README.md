@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4724](https://img.shields.io/badge/unsolved--science-PR%20%234724-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4724)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization disproving **Problem 9** (`source/Problems_in_GHDfin.tex`, Section 5.3, lines 872–875) of Boris Khesin, Gerard Misiołek, and Alexander Shnirelman, *Geometric Hydrodynamics in Open Problems* (`arXiv:2205.01143v2`; *Archive for Rational Mechanics and Analysis*, 2023).
 
