@@ -8,3 +8,8 @@ repository-code: "https://github.com/sntntHb/euler-2d-palais-smale-failure-lean4
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-09"
+doi: "10.5281/zenodo.24990808"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24990808"
+    description: "Zenodo archive for v1.0.0"
